@@ -1,0 +1,9 @@
+services:
+  - type: worker
+    name: surprises-bot
+    env: python
+    buildCommand: ""
+    startCommand: python bot/surprises_bot.py
+    envVars:
+      - key: TELEGRAM_BOT_TOKEN
+        sync: false
